@@ -1,4 +1,5 @@
 ![image](https://user-images.githubusercontent.com/68813160/160276625-5607c4e7-fb27-4cca-ace9-2d17f5cac125.png)
+
 We proceed to build classes with function and method are the most important methods in the game, without them there would be nothing. We have all 10 classes built into the game:
 * Class GameView and GameActivity are considered the &quot;pile-line&quot;
 component of the game, game changes will be updated and redrawn in each iteration.
