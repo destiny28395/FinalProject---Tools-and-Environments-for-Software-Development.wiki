@@ -4,7 +4,7 @@ Android Programming Final Project
 Fly With Us Game is a game that depicts an old man flying an airplane to shoot bullets to destroy giant birds that intend to invade the earth. The game has a lot of features; however, in this exercise newcomers are required to implement 3 states:
 1. State Menu
 2. State in-game
-3. State lose the game
+3. State quit the game
 ## State Menu
 ### Mockup
 ![image](https://user-images.githubusercontent.com/68813160/160273184-4d3f9d2a-ea29-439e-aeae-3c6d03cc48ce.png)
@@ -18,4 +18,7 @@ Fly With Us Game is a game that depicts an old man flying an airplane to shoot b
 ## State in-game
 ### Mockup
 ![image](https://user-images.githubusercontent.com/68813160/160274411-b49213c6-59ab-4ea3-9f50-5b8806af93a7.png)
-
+(Figure 2 State in-game)
+### Specification
+1. The user will move the character by pressing and dragging up/down on the left corner of the screen
+2. The user will be able to shoot bullets if they click on the right corner of the screen.
