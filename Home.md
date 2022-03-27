@@ -22,3 +22,7 @@ Fly With Us Game is a game that depicts an old man flying an airplane to shoot b
 1. The user will move the character by pressing and dragging up/down on the left corner of the screen
 2. The user will be able to shoot bullets if they click on the right corner of the screen.
 3. After the user lets the giant birds fly over the left side of the game screen, the game will be counted as a loss and return to the State Menu. The score will be updated immediately if it is the highest score recorded by the game.
+
+![image](https://user-images.githubusercontent.com/68813160/160276334-ad4a97ca-77a1-4916-a088-5346ccad1b67.png)
+
+(Figure 3 After quitting the game and getting a notification)
