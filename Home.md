@@ -13,7 +13,9 @@ Fly With Us Game is a game that depicts an old man flying an airplane to shoot b
 1. When the user opens the application, the Status menu is displayed with the 2D music pre-installed in the game.
 2. Users can customize the sound and bullets on/off by clicking the sound icon in the lower-left corner of the screen.
 3. When the user clicks the Play, the game will switch to State in-game (Figure 2 State in-game)
-4. When the user clicks the Quit, the game will be closed and send one notification (Figure 3 After quit the game and getting a notification)
+4. When the user clicks the Quit, the game will be closed and send one notification (Figure 3 After quitting the game and getting a notification)
+5. Highscore: will update the highest score achieved by the user. Each giant bird destroyed will be counted as 1 point
 ## State in-game
 ### Mockup
+![image](https://user-images.githubusercontent.com/68813160/160274411-b49213c6-59ab-4ea3-9f50-5b8806af93a7.png)
 
