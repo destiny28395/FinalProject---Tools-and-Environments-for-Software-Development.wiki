@@ -1,6 +1,6 @@
 Project development time: 1 month
 ## We breakdown the project down into 4 parts:
-### - First of all, we will create the template and structure for the State Menu through the background class and gameActivity class and mainAcitivy.xml
+### - First of all, we will create the template and structure for the State Menu through the background class and gameActivity class and mainActivity.xml
 ![image](https://user-images.githubusercontent.com/68813160/160408741-a53833a4-2aac-4ac3-b2f0-b0dd05eee3f8.png)
 ![image](https://user-images.githubusercontent.com/68813160/160410891-c29b6834-e6f7-417c-b035-a98cd948fcb9.png)
 ![image](https://user-images.githubusercontent.com/68813160/160410945-9424ffdc-0d40-4b33-be32-bec7548208ee.png)
